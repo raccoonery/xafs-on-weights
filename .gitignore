@@ -1,0 +1,4 @@
+cache/
+__pycache__/
+forward_pass/rerun/
+*.npz
